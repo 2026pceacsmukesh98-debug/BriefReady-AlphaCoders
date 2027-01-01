@@ -1,75 +1,90 @@
-# React + TypeScript + Vite
+# BriefReady
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Smart Project Requirements Analysis Tool
 
-Currently, two official plugins are available:
+**Team:** AlphaCoders  
+**Hackathon:** MeetAndHack 2026  
+**Team Leader:** Mukesh Suthar
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Live Website
 
-## React Compiler
+https://briefready-alphacoders.vercel.app
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Problem Statement
 
-## Expanding the ESLint configuration
+Freelancers and small teams often receive incomplete
+project requirements from clients.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+BriefReady helps identify confirmed, unclear and missing
+requirements before development begins.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Features
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- Client request analysis
+- Confirmed requirements detection
+- Unclear requirements detection
+- Missing requirements identification
+- Source quote extraction
+- Negation detection
+- Conflicting page-count detection
+- Editable project brief
+- Deliverables checklist
+- Client clarification questions
+- Copy brief, checklist and questions
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Technologies Used
 
-```
+- React
+- TypeScript
+- Vite
+- CSS
+- GitHub
+- Vercel
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## How to Run Locally
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+1. Clone the repository.
+2. Open the project folder.
+3. Install dependencies:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+npm install
 
-```
+4. Start the development server:
+
+npm run dev
+
+5. Open the localhost URL shown in the terminal.
+
+## Project Architecture
+
+Frontend: React and TypeScript
+
+Analysis Engine: Rule-based text analysis
+
+Hosting: Vercel
+
+Source Code: GitHub
+
+## Limitations
+
+- English-first analysis
+- Limited negation and conflict detection
+- Keyword-based extraction
+- No external AI API required
+
+## Future Improvements
+
+- More accurate requirement extraction
+- Improved source highlighting
+- Hindi and Hinglish support
+
+## Team Members
+
+- Mukesh Suthar
+- Madhav Gupta
+- Shlok Patidar
+- Kapil Kumar
+
+## Project Status
+
+Deployed and available for testing.
